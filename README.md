@@ -16,12 +16,14 @@
 <a href="https://github.com/Tra1er/devreclaim"><img src="https://raw.githubusercontent.com/Tra1er/devreclaim/main/docs/aurora-banner.svg" alt="DevReclaim"></a>
 <h3><a href="https://github.com/Tra1er/devreclaim">DevReclaim</a></h3>
 <p>Read-only storage inspection for development folders, build outputs and caches.</p>
+<p><a href="https://github.com/Tra1er/devreclaim/releases/tag/v0.1.0">Download v0.1.0 preview ↗</a></p>
 <sub>PYTHON · LOCAL-FIRST · PREVIEW</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Tra1er/packproof"><img src="https://raw.githubusercontent.com/Tra1er/packproof/main/docs/aurora-banner.svg" alt="PackProof"></a>
 <h3><a href="https://github.com/Tra1er/packproof">PackProof</a></h3>
 <p>File delivery inspection and ZIP packaging with a checksum manifest.</p>
+<p><a href="https://github.com/Tra1er/packproof/releases/tag/v0.1.0">Download v0.1.0 preview ↗</a></p>
 <sub>PYTHON · LOCAL-FIRST · PREVIEW</sub>
 </td>
 </tr>
